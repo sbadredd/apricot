@@ -1,0 +1,65 @@
+defaults:
+  - apricot@product_apricot: product_apricot
+  - _self_
+
+# APRICOT compilation knobs live in confs/apricot/product_apricot.yaml. The important ones:
+#   product_apricot.reduce_to   — how many TT factors to collapse the program to
+#   product_apricot.rmax_init   — rank cap for the initial TT-SVD of each factor
+#   product_apricot.rmax        — rank cap for the rounded multiplications
+# MNISTAdd is a chain: with `fixed_var_order` every bond only has to carry a carry bit,
+# so the exact conjunction has tiny TT ranks and these caps are never binding.
+product_apricot:
+  product_apricot:
+    reduce_to: 2
+    rmax: 500
+    rmax_init: 500
+  tree_mult:
+    record_fuzzy: true
+    record_global_metrics: true
+
+N: 2
+seed: 0
+device: "cuda"
+use_wandb: false
+fixed_var_order: true # use the chain order from programs.fixed_var_order (skip the solver)
+# Sum every carry out during the multiplication instead of carrying it as a TT mode.
+# Exact, collapses the program to 1 TT factor over the 3N+1 digit modes with unchanged
+# ranks, and roughly halves inference cost at N=15. Requires fixed_var_order=true.
+# Off by default only because the recorded runs predate it.
+eliminate_carries: false
+# Merge schedule (see apricot/ve.py). "ve" merges the pair that sums out the most carries
+# first; measured at N=100 with eliminate_carries=true it compiles in 3.1 s at log10 WMC
+# error 2e-5, against 16.5 s and 3e-4 for "tree". Runs recorded before 2026-10 used "tree".
+contraction: "ve"
+# How to turn the WMC (mantissa m, log-scale s) into the log-loss:
+#   logclamp    — log(m.clamp(eps)) + s, i.e. the TRUE log-WMC (the SDD baseline's loss)
+#   clipped_log — clamps the log-WMC itself to [log eps, 0]; at N >= 4 the correct sum's
+#                 probability starts far below eps, so the reported loss would sit pinned
+#                 at -log(eps) and tell you nothing (the gradient still flows).
+apricot_loss: "logclamp"
+# How the N+1 per-digit marginals are read out of the compiled TT:
+#   autograd — one contraction + one backward (the WMC is multilinear in each weight
+#              vector, so d WMC/d p_{y_k} IS the unnormalized marginal). Same identity
+#              the SDD baseline uses; ~8x faster at N=15, ~40x at N=100.
+#   scan     — one contraction per digit. Kept for cross-checking (agrees to ~2e-7).
+marginal_mode: "autograd"
+# true (MNISTMul's behaviour): reseed after the deterministic compile so repeated runs
+# differ. false: `seed` fully controls the run, so apricot/sdd/fuzzy share a net init.
+reseed_after_compile: true
+data_root: "data/mnist" # where MNIST is downloaded/cached
+lr: 1e-3
+lr_schedule: "none" # none | cosine (anneal lr -> lr_min over `epochs`) | step
+lr_min: 0.0 # cosine only
+lr_step_size: 10 # step only
+lr_gamma: 0.3 # step only
+epochs: 50
+test_every_n_epochs: 1
+batch_size: 32
+batch_size_test: 100
+eps: 1e-8 # clamp marginals to >= eps to keep logs finite
+results_dir: null # if null, saved under mnistadd_apricot_results/<timestamp>/
+apricot_cache_dir: "apricot_module_cache_mnistadd" # if set, save/load compiled APRICOT module here
+wandb:
+  project: null # if null, defaults to mnistadd_apricot_N{N}
+  entity: null # your wandb entity
+  name: null

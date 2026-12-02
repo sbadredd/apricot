@@ -1,0 +1,21 @@
+# MNISTAdd with exact SDD compilation (PySDD) evaluated on GPU with KLay.
+N: 2
+seed: 0
+data_seed: 0 # MNIST chunking; seeds never change the data
+device: "cuda"
+use_wandb: false
+data_root: "data/mnist" # where MNIST is downloaded/cached
+lr: 1e-3
+lr_schedule: "none" # none | cosine | step
+epochs: 30
+test_every_n_epochs: 1
+batch_size: 32
+batch_size_test: 100
+eps: 1e-8 # clamp probabilities to >= eps to keep logs finite
+sddaco:
+  compile_budget_s: null # wall-clock budget for compilation; null = unlimited
+results_dir: null # if null, saved under mnistadd_sddaco_results/<timestamp>/
+wandb:
+  project: null # if null, defaults to mnistadd_sddaco_N{N}
+  entity: null # your wandb entity
+  name: null

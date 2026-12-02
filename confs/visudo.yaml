@@ -1,0 +1,14 @@
+defaults:
+  - apricot@product_apricot: product_apricot
+  - _self_
+
+N: 9
+seed: 0
+known_models_dir: "data/sudoku_models"
+device: "cuda:0"
+use_wandb: false
+eval_samples: 100
+wandb:
+  project: mc_apricot_visudo # name of the project. If null, defaults to visudoN
+  entity: null # your wandb entity
+  name: null # name of the run. If null, defaults to a timestamp

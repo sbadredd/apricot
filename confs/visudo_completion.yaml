@@ -1,0 +1,28 @@
+defaults:
+  - apricot@product_apricot: product_apricot
+  - _self_
+
+product_apricot:
+  tree_mult:
+    record_fuzzy: true
+    record_global_metrics: true
+
+N: 9
+seed: 0
+device: "cuda"
+use_wandb: false
+free_inner: true # whether to use the free paired inner product or not
+data_dir: "data/sudoku"
+test_pct: 0.1
+lr: 1e-5
+epochs: 20
+batch_size: 8
+batch_size_test: 32
+results_dir: null # if null, saved under visudo_completion_results/<timestamp>/
+apricot_compile_seed: 0 # seed used for APRICOT compilation (cache key); null = use `seed`
+apricot_cache_dir: "apricot_module_cache" # if set, save/load compiled APRICOT module here (shared across visudo experiments)
+use_torch_compile: true
+wandb:
+  project: visudo_completion_apricot # name of the project. If null, defaults to visudoN
+  entity: null # your wandb entity
+  name: null # name of the run. If null, defaults to a timestamp

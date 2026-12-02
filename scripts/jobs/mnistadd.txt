@@ -1,0 +1,90 @@
+uv run python -m experiments.mnistadd.main_apricot N=100 epochs=30 lr=1e-3 batch_size=8 eliminate_carries=true device=__GPU__ seed=0 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N100_s0
+uv run python -m experiments.mnistadd.main_sddaco N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=0 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N100_s0
+uv run python -m experiments.mnistadd.main_fuzzy N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=0 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N100_s0
+uv run python -m experiments.mnistadd.main_apricot N=100 epochs=30 lr=1e-3 batch_size=8 eliminate_carries=true device=__GPU__ seed=1 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N100_s1
+uv run python -m experiments.mnistadd.main_sddaco N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=1 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N100_s1
+uv run python -m experiments.mnistadd.main_fuzzy N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=1 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N100_s1
+uv run python -m experiments.mnistadd.main_apricot N=100 epochs=30 lr=1e-3 batch_size=8 eliminate_carries=true device=__GPU__ seed=2 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N100_s2
+uv run python -m experiments.mnistadd.main_sddaco N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=2 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N100_s2
+uv run python -m experiments.mnistadd.main_fuzzy N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=2 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N100_s2
+uv run python -m experiments.mnistadd.main_apricot N=100 epochs=30 lr=1e-3 batch_size=8 eliminate_carries=true device=__GPU__ seed=3 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N100_s3
+uv run python -m experiments.mnistadd.main_sddaco N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=3 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N100_s3
+uv run python -m experiments.mnistadd.main_fuzzy N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=3 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N100_s3
+uv run python -m experiments.mnistadd.main_apricot N=100 epochs=30 lr=1e-3 batch_size=8 eliminate_carries=true device=__GPU__ seed=4 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N100_s4
+uv run python -m experiments.mnistadd.main_sddaco N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=4 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N100_s4
+uv run python -m experiments.mnistadd.main_fuzzy N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=4 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N100_s4
+uv run python -m experiments.mnistadd.main_apricot N=10 epochs=30 lr=1e-3 device=__GPU__ seed=0 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N10_s0
+uv run python -m experiments.mnistadd.main_sddaco N=10 epochs=30 lr=1e-3 device=__GPU__ seed=0 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N10_s0
+uv run python -m experiments.mnistadd.main_fuzzy N=10 epochs=30 lr=1e-3 device=__GPU__ seed=0 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N10_s0
+uv run python -m experiments.mnistadd.main_apricot N=1 epochs=30 lr=1e-3 device=__GPU__ seed=0 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N1_s0
+uv run python -m experiments.mnistadd.main_sddaco N=1 epochs=30 lr=1e-3 device=__GPU__ seed=0 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N1_s0
+uv run python -m experiments.mnistadd.main_fuzzy N=1 epochs=30 lr=1e-3 device=__GPU__ seed=0 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N1_s0
+uv run python -m experiments.mnistadd.main_apricot N=10 epochs=30 lr=1e-3 device=__GPU__ seed=1 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N10_s1
+uv run python -m experiments.mnistadd.main_sddaco N=10 epochs=30 lr=1e-3 device=__GPU__ seed=1 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N10_s1
+uv run python -m experiments.mnistadd.main_fuzzy N=10 epochs=30 lr=1e-3 device=__GPU__ seed=1 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N10_s1
+uv run python -m experiments.mnistadd.main_apricot N=1 epochs=30 lr=1e-3 device=__GPU__ seed=1 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N1_s1
+uv run python -m experiments.mnistadd.main_sddaco N=1 epochs=30 lr=1e-3 device=__GPU__ seed=1 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N1_s1
+uv run python -m experiments.mnistadd.main_fuzzy N=1 epochs=30 lr=1e-3 device=__GPU__ seed=1 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N1_s1
+uv run python -m experiments.mnistadd.main_apricot N=10 epochs=30 lr=1e-3 device=__GPU__ seed=2 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N10_s2
+uv run python -m experiments.mnistadd.main_sddaco N=10 epochs=30 lr=1e-3 device=__GPU__ seed=2 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N10_s2
+uv run python -m experiments.mnistadd.main_fuzzy N=10 epochs=30 lr=1e-3 device=__GPU__ seed=2 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N10_s2
+uv run python -m experiments.mnistadd.main_apricot N=1 epochs=30 lr=1e-3 device=__GPU__ seed=2 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N1_s2
+uv run python -m experiments.mnistadd.main_sddaco N=1 epochs=30 lr=1e-3 device=__GPU__ seed=2 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N1_s2
+uv run python -m experiments.mnistadd.main_fuzzy N=1 epochs=30 lr=1e-3 device=__GPU__ seed=2 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N1_s2
+uv run python -m experiments.mnistadd.main_apricot N=10 epochs=30 lr=1e-3 device=__GPU__ seed=3 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N10_s3
+uv run python -m experiments.mnistadd.main_sddaco N=10 epochs=30 lr=1e-3 device=__GPU__ seed=3 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N10_s3
+uv run python -m experiments.mnistadd.main_fuzzy N=10 epochs=30 lr=1e-3 device=__GPU__ seed=3 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N10_s3
+uv run python -m experiments.mnistadd.main_apricot N=1 epochs=30 lr=1e-3 device=__GPU__ seed=3 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N1_s3
+uv run python -m experiments.mnistadd.main_sddaco N=1 epochs=30 lr=1e-3 device=__GPU__ seed=3 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N1_s3
+uv run python -m experiments.mnistadd.main_fuzzy N=1 epochs=30 lr=1e-3 device=__GPU__ seed=3 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N1_s3
+uv run python -m experiments.mnistadd.main_apricot N=10 epochs=30 lr=1e-3 device=__GPU__ seed=4 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N10_s4
+uv run python -m experiments.mnistadd.main_sddaco N=10 epochs=30 lr=1e-3 device=__GPU__ seed=4 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N10_s4
+uv run python -m experiments.mnistadd.main_fuzzy N=10 epochs=30 lr=1e-3 device=__GPU__ seed=4 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N10_s4
+uv run python -m experiments.mnistadd.main_apricot N=1 epochs=30 lr=1e-3 device=__GPU__ seed=4 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N1_s4
+uv run python -m experiments.mnistadd.main_sddaco N=1 epochs=30 lr=1e-3 device=__GPU__ seed=4 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N1_s4
+uv run python -m experiments.mnistadd.main_fuzzy N=1 epochs=30 lr=1e-3 device=__GPU__ seed=4 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N1_s4
+uv run python -m experiments.mnistadd.main_apricot N=100 epochs=30 lr=1e-3 batch_size=8 eliminate_carries=true device=__GPU__ seed=5 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N100_s5
+uv run python -m experiments.mnistadd.main_sddaco N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=5 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N100_s5
+uv run python -m experiments.mnistadd.main_fuzzy N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=5 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N100_s5
+uv run python -m experiments.mnistadd.main_apricot N=100 epochs=30 lr=1e-3 batch_size=8 eliminate_carries=true device=__GPU__ seed=6 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N100_s6
+uv run python -m experiments.mnistadd.main_sddaco N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=6 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N100_s6
+uv run python -m experiments.mnistadd.main_fuzzy N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=6 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N100_s6
+uv run python -m experiments.mnistadd.main_apricot N=100 epochs=30 lr=1e-3 batch_size=8 eliminate_carries=true device=__GPU__ seed=7 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N100_s7
+uv run python -m experiments.mnistadd.main_sddaco N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=7 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N100_s7
+uv run python -m experiments.mnistadd.main_fuzzy N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=7 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N100_s7
+uv run python -m experiments.mnistadd.main_apricot N=100 epochs=30 lr=1e-3 batch_size=8 eliminate_carries=true device=__GPU__ seed=8 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N100_s8
+uv run python -m experiments.mnistadd.main_sddaco N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=8 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N100_s8
+uv run python -m experiments.mnistadd.main_fuzzy N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=8 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N100_s8
+uv run python -m experiments.mnistadd.main_apricot N=100 epochs=30 lr=1e-3 batch_size=8 eliminate_carries=true device=__GPU__ seed=9 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N100_s9
+uv run python -m experiments.mnistadd.main_sddaco N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=9 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N100_s9
+uv run python -m experiments.mnistadd.main_fuzzy N=100 epochs=30 lr=1e-3 batch_size=8 device=__GPU__ seed=9 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N100_s9
+uv run python -m experiments.mnistadd.main_apricot N=10 epochs=30 lr=1e-3 device=__GPU__ seed=5 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N10_s5
+uv run python -m experiments.mnistadd.main_sddaco N=10 epochs=30 lr=1e-3 device=__GPU__ seed=5 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N10_s5
+uv run python -m experiments.mnistadd.main_fuzzy N=10 epochs=30 lr=1e-3 device=__GPU__ seed=5 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N10_s5
+uv run python -m experiments.mnistadd.main_apricot N=1 epochs=30 lr=1e-3 device=__GPU__ seed=5 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N1_s5
+uv run python -m experiments.mnistadd.main_sddaco N=1 epochs=30 lr=1e-3 device=__GPU__ seed=5 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N1_s5
+uv run python -m experiments.mnistadd.main_fuzzy N=1 epochs=30 lr=1e-3 device=__GPU__ seed=5 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N1_s5
+uv run python -m experiments.mnistadd.main_apricot N=10 epochs=30 lr=1e-3 device=__GPU__ seed=6 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N10_s6
+uv run python -m experiments.mnistadd.main_sddaco N=10 epochs=30 lr=1e-3 device=__GPU__ seed=6 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N10_s6
+uv run python -m experiments.mnistadd.main_fuzzy N=10 epochs=30 lr=1e-3 device=__GPU__ seed=6 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N10_s6
+uv run python -m experiments.mnistadd.main_apricot N=1 epochs=30 lr=1e-3 device=__GPU__ seed=6 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N1_s6
+uv run python -m experiments.mnistadd.main_sddaco N=1 epochs=30 lr=1e-3 device=__GPU__ seed=6 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N1_s6
+uv run python -m experiments.mnistadd.main_fuzzy N=1 epochs=30 lr=1e-3 device=__GPU__ seed=6 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N1_s6
+uv run python -m experiments.mnistadd.main_apricot N=10 epochs=30 lr=1e-3 device=__GPU__ seed=7 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N10_s7
+uv run python -m experiments.mnistadd.main_sddaco N=10 epochs=30 lr=1e-3 device=__GPU__ seed=7 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N10_s7
+uv run python -m experiments.mnistadd.main_fuzzy N=10 epochs=30 lr=1e-3 device=__GPU__ seed=7 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N10_s7
+uv run python -m experiments.mnistadd.main_apricot N=1 epochs=30 lr=1e-3 device=__GPU__ seed=7 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N1_s7
+uv run python -m experiments.mnistadd.main_sddaco N=1 epochs=30 lr=1e-3 device=__GPU__ seed=7 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N1_s7
+uv run python -m experiments.mnistadd.main_fuzzy N=1 epochs=30 lr=1e-3 device=__GPU__ seed=7 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N1_s7
+uv run python -m experiments.mnistadd.main_apricot N=10 epochs=30 lr=1e-3 device=__GPU__ seed=8 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N10_s8
+uv run python -m experiments.mnistadd.main_sddaco N=10 epochs=30 lr=1e-3 device=__GPU__ seed=8 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N10_s8
+uv run python -m experiments.mnistadd.main_fuzzy N=10 epochs=30 lr=1e-3 device=__GPU__ seed=8 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N10_s8
+uv run python -m experiments.mnistadd.main_apricot N=1 epochs=30 lr=1e-3 device=__GPU__ seed=8 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N1_s8
+uv run python -m experiments.mnistadd.main_sddaco N=1 epochs=30 lr=1e-3 device=__GPU__ seed=8 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N1_s8
+uv run python -m experiments.mnistadd.main_fuzzy N=1 epochs=30 lr=1e-3 device=__GPU__ seed=8 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N1_s8
+uv run python -m experiments.mnistadd.main_apricot N=10 epochs=30 lr=1e-3 device=__GPU__ seed=9 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N10_s9
+uv run python -m experiments.mnistadd.main_sddaco N=10 epochs=30 lr=1e-3 device=__GPU__ seed=9 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N10_s9
+uv run python -m experiments.mnistadd.main_fuzzy N=10 epochs=30 lr=1e-3 device=__GPU__ seed=9 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N10_s9
+uv run python -m experiments.mnistadd.main_apricot N=1 epochs=30 lr=1e-3 device=__GPU__ seed=9 reseed_after_compile=false apricot_cache_dir=null use_wandb=true wandb.project=mnistadd wandb.name=apricot_N1_s9
+uv run python -m experiments.mnistadd.main_sddaco N=1 epochs=30 lr=1e-3 device=__GPU__ seed=9 use_wandb=true wandb.project=mnistadd wandb.name=sdd_N1_s9
+uv run python -m experiments.mnistadd.main_fuzzy N=1 epochs=30 lr=1e-3 device=__GPU__ seed=9 use_wandb=true wandb.project=mnistadd wandb.name=fuzzy_N1_s9

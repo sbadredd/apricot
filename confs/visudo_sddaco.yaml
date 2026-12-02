@@ -1,0 +1,12 @@
+N: 9
+seed: 0
+use_wandb: false
+wandb:
+  project: mc_sddaco_visudo
+  entity: null # your wandb entity
+  name: null
+sddaco:
+  matchmaking: "shared_vars"
+  exact_matching: false # whether to use a heuristic or not for the optimal shared_vars matchmaking
+  reduce_to: 1
+  tracker_dir: "sddaco_trackers"

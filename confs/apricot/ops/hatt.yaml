@@ -1,0 +1,9 @@
+_target_: apricot.configs.HattConfig
+nswp: 2
+rmax: 1024
+eps: 1.0e-10
+oversample: 20
+sketch_type: "TT"
+noise_type: "rademacher"
+orthogonalize_sketch: true
+normalize_compression: true

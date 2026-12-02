@@ -1,0 +1,21 @@
+N: 9
+seed: 0
+device: "cuda"
+use_wandb: false
+data_dir: "data/sudoku"
+test_pct: 0.1
+lr: 1e-5
+epochs: 20
+batch_size: 8
+batch_size_test: 32
+results_dir: null # if null, saved under visudo_completion_sddaco_results/<timestamp>/
+sddaco:
+  matchmaking: "shared_vars"
+  exact_matching: false
+  reduce_to: 41
+  tracker_dir: "sddaco_trackers"
+prob_eps: 1e-7 # clamp probs to [eps, 1-eps] to keep log finite for one-hot target cells
+wandb:
+  project: visudo_completion_sddaco # name of the project. If null, defaults to visudo_completion_sddaco{N}
+  entity: null # your wandb entity
+  name: null # name of the run. If null, defaults to a tag from the run

@@ -1,0 +1,9 @@
+_target_: apricot.configs.TCIConfig
+rmax: 1024
+eps: 1.0e-6
+num_sweeps: 2
+open_sites: 2
+maxvol_selection: "maxvol"
+skip_orthogonalization: false
+stabilize_maxvol: true
+extract_sweep_scale: false

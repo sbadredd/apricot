@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "APRICOT"
+abstract: "Code for the paper 'Where to Approximate in Neurosymbolic Inference?' (NeurIPS 2026)."
+authors:
+  - family-names: Badreddine
+    given-names: Samy
+license: MIT
+repository-code: "https://github.com/sbadredd/apricot"
+preferred-citation:
+  type: conference-paper
+  title: "Where to Approximate in Neurosymbolic Inference?"
+  authors:
+    - family-names: Badreddine
+      given-names: Samy
+    - family-names: van Krieken
+      given-names: Emile
+    - family-names: Serafini
+      given-names: Luciano
+    - family-names: Vergari
+      given-names: Antonio
+  collection-title: "Advances in Neural Information Processing Systems"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2611.13862"
+  url: "https://arxiv.org/abs/2611.13862"

@@ -1,0 +1,10 @@
+_target_: apricot.configs.RSIConfig
+rmax: 1024
+eps: 1e-6
+oversample: 50
+open_sites: 2
+num_sweeps: 2 # put a number < 1 to do only one L2R sweep, as in the RSI paper
+sketch_type: "KRP"
+noise_type: "gaussian"
+normalize_compression: true
+extract_sweep_scale: false

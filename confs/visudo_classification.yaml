@@ -1,0 +1,39 @@
+defaults:
+  - apricot@product_apricot: product_apricot
+  - _self_
+
+product_apricot:
+  tree_mult:
+    record_fuzzy: true
+    record_global_metrics: true
+  partitioning:
+    max_size: 1e6
+  product_apricot:
+    rmax_init: 30
+    reduce_to: 100
+
+N: 9
+seed: 0
+device: "cuda"
+use_wandb: false
+free_inner: false # whether to use the free paired inner product or not
+data_basepath: "." # base path containing data/ViSudo-PC
+data_split: 1
+data_num_train: "00100"
+data_overlap: "0.00"
+train_negatives: false # include the negative (invalid sudoku) puzzles in train
+use_test_for_eval: true # if true, use the test split for eval; otherwise use the valid split
+lr: 1e-3
+epochs: 2000
+test_every_n_epochs: 10 # run eval every N epochs (and always on the last epoch)
+batch_size: 20
+batch_size_test: 100
+eps: 1e-8 # clamp WMC to >= eps to keep log(p) and log(1-p) finite
+results_dir: null # if null, saved under visudo_classification_results/<timestamp>/
+apricot_compile_seed: 0 # seed used for APRICOT compilation (cache key); null = use `seed`
+apricot_cache_dir: "apricot_module_cache" # if set, save/load compiled APRICOT module here (shared across visudo experiments)
+use_torch_compile: false
+wandb:
+  project: visudo_classification_apricot # name of the project. If null, defaults to visudo_classification{N}
+  entity: null # your wandb entity
+  name: null # name of the run. If null, defaults to a tag from factor count + rank

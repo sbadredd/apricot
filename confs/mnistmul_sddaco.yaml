@@ -1,0 +1,26 @@
+# MNISTMul with exact SDD compilation (PySDD) evaluated on GPU with KLay.
+N: 2
+seed: 0
+data_seed: 0 # MNIST chunking; seeds never change the data
+device: "cuda"
+use_wandb: false
+data_root: "data/mnist" # where MNIST is downloaded/cached
+lr: 1e-3
+lr_schedule: "none" # none | cosine | step
+epochs: 10
+test_every_n_epochs: 1
+batch_size: 32
+batch_size_test: 100
+eps: 1e-8 # clamp probabilities to >= eps to keep logs finite
+program: "latent" # carry | latent
+sddaco:
+  strategy: "sequential" # sequential: one exact SDD. aco: pairwise apply rounds down to reduce_to
+  reduce_to: 1
+  matchmaking: "shared_vars"
+  exact_matching: false
+  compile_budget_s: null # wall-clock budget for compilation; null = unlimited
+results_dir: null # if null, saved under mnistmul_sddaco_results/<timestamp>/
+wandb:
+  project: null # if null, defaults to mnistmul_sddaco_N{N}
+  entity: null # your wandb entity
+  name: null

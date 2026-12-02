@@ -1,0 +1,22 @@
+N: 9
+seed: 0
+device: "cuda"
+use_wandb: false
+data_basepath: "." # base path containing data/ViSudo-PC
+data_split: 1
+data_num_train: "00100"
+data_overlap: "0.00"
+train_negatives: false # include the negative (invalid sudoku) puzzles in train
+use_test_for_eval: true # if true, use the test split for eval; otherwise use the valid split
+lr: 1e-3
+epochs: 2000
+test_every_n_epochs: 10 # run eval every N epochs (and always on the last epoch)
+batch_size: 20
+batch_size_test: 100
+results_dir: null # if null, saved under visudo_classification_fuzzy_results/<timestamp>/
+use_torch_compile: false
+prob_eps: 1e-7 # clamp WMCs to >= eps to keep the log finite
+wandb:
+  project: visudo_classification_fuzzy # name of the project. If null, defaults to visudo_classification_fuzzy{N}
+  entity: null # your wandb entity
+  name: null # name of the run. If null, defaults to fuzzy_<n_factors>

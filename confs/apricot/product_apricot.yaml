@@ -1,0 +1,37 @@
+defaults:
+  - ops@op_config: httround # httround (TT-Round), ttround, hatt, tci, rsi
+  - _self_
+
+product_apricot:
+  _target_: apricot.configs.ProductAPRICOTConfig
+  reduce_to: 2
+  eps: 1e-8
+  rmax: 500
+  rmax_init: 30 # rank for TT-SVD
+  rmax_exact: -1 # rank for exact multiplication. If -1, defaults to rmax
+
+tree_mult:
+  _target_: apricot.configs.TreeMultiplierConfig
+  tree_width: 2
+  ntries: 1
+  matchmaking: "shared_vars"
+  double_precision: false
+  orthogonalize: false
+  extract_scale: false
+  start_with_standard: true
+  strict_reduce_to: false # if true, stop exactly at reduce_to factors instead of overshooting
+  offload_to_cpu: true
+  record_fuzzy: true
+  record_global_metrics: true
+
+partitioning:
+  _target_: apricot.configs.PartitioningConfig
+  method: "hg_partitioning" # "hg_partitioning" or "random"
+  # Partitioning densely multiplies groups of factors *before* the TT-SVD. It merges
+  # factors while keeping all their variables, so it produces few high-rank factors and
+  # leaves the multiplication tree with one huge truncation instead of several cheap
+  # ones (measured on a MNISTMul ablation: log-MC error 0.22 merged vs 0.0001 unmerged).
+  # A `numel` budget is a poor proxy for TT rank, so partitioning is off by default;
+  # set max_size > 0 (or num_partitions) to re-enable it.
+  max_size: -1 # <= 0 disables partitioning. Ignored if num_partitions is not null
+  num_partitions: null # If null, creates as many partitions as needed to satisfy max_size

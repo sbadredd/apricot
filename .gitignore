@@ -1,0 +1,28 @@
+# environments / caches
+.venv/
+__pycache__/
+*.py[oc]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# datasets (see README > Data)
+data/mnist/
+data/ViSudo-PC/
+data/clevr_hans/
+data/sudoku/*.pt
+data/mnistadd/
+data/mnistmul/
+
+# run outputs
+outputs/
+logs/
+wandb/
+mult_trackers/
+sddaco_trackers/
+apricot_module_cache*/
+*_results/
+clevr_resampled_runs/
+experiments/visudo/plot_pareto/

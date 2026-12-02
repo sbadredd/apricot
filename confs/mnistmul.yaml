@@ -1,0 +1,33 @@
+defaults:
+  - apricot@product_apricot: product_apricot
+  - _self_
+
+# APRICOT compilation knobs live in confs/apricot/product_apricot.yaml. The important ones:
+#   product_apricot.reduce_to   — how many TT factors to collapse the program to (default 2)
+#   product_apricot.rmax_init   — rank cap for the initial TT-SVD of each factor (default 30)
+#   product_apricot.rmax        — rank cap for the rounded multiplications (default 500)
+# Higher ranks -> more accurate joint (approaches exact), at more compute; this is the
+# accuracy/cost knob to sweep. Override e.g. `product_apricot.product_apricot.rmax=1000`.
+product_apricot:
+  tree_mult:
+    record_fuzzy: true
+    record_global_metrics: true
+
+N: 2
+seed: 0
+device: "cuda"
+use_wandb: false
+program: "carry" # carry | latent (see experiments/mnistmul/README.md)
+data_root: "data/mnist" # where MNIST is downloaded/cached
+lr: 1e-3
+epochs: 50
+test_every_n_epochs: 1
+batch_size: 32
+batch_size_test: 100
+eps: 1e-8 # clamp marginals to >= eps to keep logs finite
+results_dir: null # if null, saved under mnistmul_apricot_results/<timestamp>/
+apricot_cache_dir: "apricot_module_cache_mnistmul" # if set, save/load compiled APRICOT module here
+wandb:
+  project: null # if null, defaults to mnistmul_apricot_N{N}
+  entity: null # your wandb entity
+  name: null

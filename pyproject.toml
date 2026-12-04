@@ -12,7 +12,7 @@ license-files = ["LICENSE"]
 authors = [{ name = "Samy Badreddine" }]
 requires-python = ">=3.9"
 dependencies = [
-    "symtt",
+    "symtt>=0.1.0",
     "torch>=2.8.0",
     "torchvision>=0.23.0",
     "numpy>=2.0.2",
@@ -33,9 +33,6 @@ dependencies = [
 
 [dependency-groups]
 dev = ["pytest>=8.4.2"]
-
-[tool.uv.sources]
-symtt = { git = "https://github.com/sbadredd/symtt.git" }
 
 [tool.hatch.build.targets.wheel]
 packages = ["apricot", "experiments", "baselines"]
